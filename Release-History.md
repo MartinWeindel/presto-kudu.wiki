@@ -1,0 +1,11 @@
+## presto-kudu-0.189.1.zip
+In progress
+* Presto 0.189
+* Kudu 1.4.0 to 1.5.0
+
+## [presto-kudu-0.181.1.zip](https://github.com/MartinWeindel/presto-kudu/releases/download/v0.181.1/presto-kudu-0.181.1.zip)
+Release [0.181.1](https://github.com/MartinWeindel/presto-kudu/releases/tag/v0.181.1) supports
+* Presto 0.181 to 0.185
+* Kudu 1.4.0 to 1.5.0
+
+
