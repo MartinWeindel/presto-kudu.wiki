@@ -1,3 +1,8 @@
+## [presto-kudu-1.6-0.193.1.zip](https://github.com/MartinWeindel/presto-kudu/releases/download/v0.193.1/presto-kudu-1.6-0.193.1.zip)
+Release [0.193.1](https://github.com/MartinWeindel/presto-kudu/releases/tag/v0.193.1) supports
+* tested with Presto 0.193
+* Kudu 1.4.0, 1.5.0, or 1.6.0
+
 ## [presto-kudu-1.6-0.190.1.zip](https://github.com/MartinWeindel/presto-kudu/releases/download/v0.190.1/presto-kudu-1.6-0.190.1.zip)
 Release [0.190.1](https://github.com/MartinWeindel/presto-kudu/releases/tag/v0.190.1) supports
 * tested with Presto 0.190
